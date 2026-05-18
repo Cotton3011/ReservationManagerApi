@@ -1,0 +1,6 @@
+@ReservationManagerApi_HostAddress = http://localhost:5126
+
+GET {{ReservationManagerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
